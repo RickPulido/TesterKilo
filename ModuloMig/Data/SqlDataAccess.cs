@@ -237,5 +237,28 @@ namespace ModuloMig.Data
                 }
             }
         }
+        public void SaveAdminChanges(DataTable dtUsers, DataTable dtOverridesView, string currentModuleButtonName)
+        {
+            try
+            {
+                // Guardar cambios en usuarios
+                if (dtUsers?.GetChanges() != null)
+                {
+                    UpdateUsers(dtUsers.GetChanges());
+                    dtUsers.AcceptChanges();
+                }
+
+                // Guardar overrides del módulo actual
+                if (!string.IsNullOrEmpty(currentModuleButtonName) && dtOverridesView != null)
+                {
+                    ReplaceOverrides(currentModuleButtonName, dtOverridesView);
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new InvalidOperationException($"Error al guardar cambios administrativos: {ex.Message}", ex);
+            }
+        }
+
     }
 }

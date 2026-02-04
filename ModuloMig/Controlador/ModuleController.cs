@@ -45,7 +45,14 @@ namespace ModuloMig.Controlador
             _view.PlantFilterChanged += OnPlantFilterChanged;
         }
 
+
+        private static readonly string[] ALLOWED_ROOTS =
+        (System.Configuration.ConfigurationManager.AppSettings["ALLOWED_ROOTS"] ?? "")
+        .Split(new[] { ',' }, StringSplitOptions.RemoveEmptyEntries);
+
         // === MÉTODOS PRINCIPALES ===
+
+
 
         public void LoadModules(int? plantFilter = null)
         {

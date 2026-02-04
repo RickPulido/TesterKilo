@@ -81,6 +81,12 @@ namespace ModuloMig
             _overrides = new OverridesStore();
             _favoritesManager = new FavoritesManager();
 
+            _adminCanEdit = false;
+            _dtModulesConfig = null;
+            _favoritesNode = null;
+            _adminSplit = null;
+
+
             this.Load += MainForm_Load;
            // this.Shown += MainForm_Shown;
            // this.Resize += MainForm_Resize;
@@ -1073,18 +1079,55 @@ namespace ModuloMig
         }
 
         private void BtnNewModule_Click(object sender, EventArgs e)
-        {   
-            _mainController.CreateModule();
+        {
+            using (var form = new ModuleEditForm(null))
+            {
+                if (form.ShowDialog(this) == DialogResult.OK)
+                {
+                    var module = form.Module;
+                    _mainController.CreateModule(module);
+                    UpdateStatus($"Módulo '{module.Name}' creado");
+                    RefreshAll();
+                }
+            }
         }
 
         private void BtnSaveModule_Click(object sender, EventArgs e)
         {
-          _mainController.UpdateModule();
+            if (dgvModulesConfig?.CurrentRow?.DataBoundItem is DataRowView drv)
+            {
+                EditSelectedModule();
+            }
         }
 
         private void BtnDeleteModule_Click(object sender, EventArgs e)
         {
-           _dataAccess.DeleteModule();
+            if (dgvModulesConfig?.CurrentRow?.DataBoundItem is DataRowView drv)
+            {
+                string buttonName = Convert.ToString(drv["ButtonName"]);
+                string moduleName = Convert.ToString(drv["Name"]);
+
+                var result = MessageBox.Show(
+                    $"¿Está seguro de eliminar el módulo '{moduleName}'?",
+                    "Confirmar Eliminación",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Warning);
+
+                if (result == DialogResult.Yes)
+                {
+                    try
+                    {
+                        _dataAccess.DeleteModule(buttonName);
+                        UpdateStatus("Módulo eliminado");
+                        RefreshAll();
+                    }
+                    catch (Exception ex)
+                    {
+                        MessageBox.Show($"Error al eliminar módulo: {ex.Message}",
+                            "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    }
+                }
+            }
         }
 
         private void DgvModulesConfig_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
@@ -2135,7 +2178,29 @@ private void ConfigureUsersGrid()
 
         private void BtnAdminGuardar_Click(object sender, EventArgs e)
         {
-           _dataAccess.SaveAdminChanges();
+            try
+            {
+                string currentModuleButtonName = null;
+                if (dgvModulos?.CurrentRow?.DataBoundItem is DataRowView drv)
+                {
+                    currentModuleButtonName = Convert.ToString(drv["ButtonName"]);
+                }
+
+                _mainController.SaveAdminChanges(currentModuleButtonName);
+
+                if (btnAdminGuardar != null)
+                {
+                    btnAdminGuardar.Enabled = false;
+                    btnAdminGuardar.BackColor = SystemColors.Control;
+                }
+
+                UpdateStatus("Cambios guardados exitosamente");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error al guardar: {ex.Message}", "Error",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
 
         private void DgvModulos_SelectionChanged(object sender, EventArgs e)
@@ -2549,7 +2614,40 @@ private void ConfigureUsersGrid()
 
         private void ApplySearch(string text, FlowLayoutPanel scope)
         {
-            _mainController.searchModules(text, scope);
+            _mainController.SearchModules(text);
+            // La implementación real de búsqueda debe estar aquí en MainForm
+            // ya que tiene acceso directo a los controles
+
+            if (scope == null || string.IsNullOrWhiteSpace(text))
+            {
+                // Mostrar todos
+                foreach (Control ctrl in scope?.Controls ?? Enumerable.Empty<Control>())
+                {
+                    if (ctrl.Tag is ModuleDef m)
+                    {
+                        bool canSee = _roleManager.CanSeeModule(
+                            ctrl.Name, m, Session.TypeAut,
+                            Session.EmpId ?? Session.LogonName, _overrides);
+                        ctrl.Visible = canSee;
+                    }
+                }
+                return;
+            }
+
+            // Filtrar por texto
+            foreach (Control ctrl in scope.Controls)
+            {
+                if (ctrl.Tag is ModuleDef module)
+                {
+                    bool nameMatch = module.Name.IndexOf(text,
+                        StringComparison.OrdinalIgnoreCase) >= 0;
+                    bool canSee = _roleManager.CanSeeModule(
+                        ctrl.Name, module, Session.TypeAut,
+                        Session.EmpId ?? Session.LogonName, _overrides);
+
+                    ctrl.Visible = nameMatch && canSee;
+                }
+            }
         }
 
 

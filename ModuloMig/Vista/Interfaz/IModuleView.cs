@@ -22,6 +22,9 @@ namespace ModuloMig.Vista.Interfaz
         void UpdateModuleVisibility(string buttonName, bool visible);
         void ShowModuleContextMenu(ModuleDef module, Point location);
 
+        void UpdateStatus(string message);
+
+
         // === FAVORITOS ===
         void LoadFavorites(List<string> favoriteButtonNames);
         void RefreshFavorites();

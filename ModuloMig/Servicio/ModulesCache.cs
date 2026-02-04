@@ -1,6 +1,8 @@
 using System;
 using System.Data;
 using System.Threading.Tasks;
+using ModuloMig.Servicio;
+
 
 namespace ModuloMig.Servicio
 {

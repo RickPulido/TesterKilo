@@ -42,5 +42,9 @@ namespace ModuloMig.Data
         /// Reemplaza los overrides de un módulo específico.
         /// </summary>
         void ReplaceOverrides(string buttonName, DataTable overridesView);
+
+        void SaveAdminChanges(DataTable dtUsers, DataTable dtOverridesView, string currentModuleButtonName);
+
+
     }
 }

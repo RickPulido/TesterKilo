@@ -2,6 +2,8 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using ModuloMig.Controlador;
+using ModuloMig.Modelo;
 
 namespace ModuloMig.Servicio
 {
@@ -57,10 +59,22 @@ namespace ModuloMig.Servicio
             return name;
         }
 
-        private void LoadFavorites()
+        // Cambiar de private a public:
+        public void LoadFavorites(string userName)
         {
             try
             {
+                // Actualizar ruta si se proporciona userName
+                if (!string.IsNullOrEmpty(userName))
+                {
+                    userName = SanitizeFileName(userName);
+                    string appData = Path.Combine(
+                        Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
+                        "ModuloMig"
+                    );
+                    _favoritesPath = Path.Combine(appData, $"favorites_{userName}.json");
+                }
+
                 if (File.Exists(_favoritesPath))
                 {
                     string json = File.ReadAllText(_favoritesPath);

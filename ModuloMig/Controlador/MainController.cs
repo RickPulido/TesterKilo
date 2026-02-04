@@ -6,6 +6,7 @@ using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Diagnostics;
+using System.Linq;
 using System.Windows.Forms;
 
 namespace ModuloMig.Controlador
@@ -27,6 +28,7 @@ namespace ModuloMig.Controlador
         private DataTable _dtModulesAdmin;
         private DataTable _dtModulesConfig;
         private DataTable _dtUsers;
+
         private DataTable _dtOverridesView;
         private FavoritesManager _favoritesManager;
         private bool _adminCanEdit = false;
@@ -83,6 +85,10 @@ namespace ModuloMig.Controlador
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        private static readonly string[] ALLOWED_ROOTS =
+       (System.Configuration.ConfigurationManager.AppSettings["ALLOWED_ROOTS"] ?? "")
+       .Split(new[] { ',' }, StringSplitOptions.RemoveEmptyEntries);
 
         /// <summary>
         /// Filtra datos de administración.
@@ -233,17 +239,52 @@ namespace ModuloMig.Controlador
         /// <summary>
         /// Crea un nuevo módulo.
         /// </summary>
-        public void CreateModule(DataRow row)
+        public void CreateModule(ModuleDef module)
         {
-            _dataAccess.UpsertModule(row);
+            if (module == null)
+                throw new ArgumentNullException(nameof(module));
+
+            var newRow = _dtModulesConfig.NewRow();
+            newRow["ButtonName"] = module.ButtonName;
+            newRow["Name"] = module.Name;
+            newRow["ExePath"] = module.ExePath;
+            newRow["WorkingDir"] = module.WorkingDir ?? "";
+            newRow["IconPath"] = module.IconPath ?? "";
+            newRow["Category"] = "";
+            newRow["RequiresElevation"] = module.RequiresElevation;
+            newRow["RolesMinTypeAut"] = module.RolesMinTypeAut;
+            newRow["Plant"] = module.Plant;
+            newRow["IsTest"] = module.IsTest;
+
+            _dtModulesConfig.Rows.Add(newRow);
+            _dataAccess.UpsertModule(newRow);
         }
 
         /// <summary>
         /// Actualiza un módulo existente.
         /// </summary>
-        public void UpdateModule(DataRow row)
+        public void UpdateModule(ModuleDef module)
         {
-            _dataAccess.UpsertModule(row);
+            if (module == null)
+                throw new ArgumentNullException(nameof(module));
+
+            var row = _dtModulesConfig.AsEnumerable()
+                .FirstOrDefault(r => r["ButtonName"].ToString() == module.ButtonName);
+
+            if (row != null)
+            {
+                row["Name"] = module.Name;
+                row["ExePath"] = module.ExePath;
+                row["WorkingDir"] = module.WorkingDir ?? "";
+                row["IconPath"] = module.IconPath ?? "";
+                row["Category"] = "";
+                row["RequiresElevation"] = module.RequiresElevation;
+                row["RolesMinTypeAut"] = module.RolesMinTypeAut;
+                row["Plant"] = module.Plant;
+                row["IsTest"] = module.IsTest;
+
+                _dataAccess.UpsertModule(row);
+            }
         }
 
         /// <summary>
@@ -253,6 +294,22 @@ namespace ModuloMig.Controlador
         {
             // Implementación de búsqueda - debe ser manejada en MainForm
             Debug.WriteLine($"Searching modules: {searchText}");
+        }
+
+
+        public void SaveAdminChanges(string currentModuleButtonName)
+        {
+            try
+            {
+                _dataAccess.SaveAdminChanges(_dtUsers, _dtOverridesView, currentModuleButtonName);
+                UpdateStatus("Cambios guardados exitosamente");
+            }
+            catch (Exception ex)
+            {
+                System.Windows.Forms.MessageBox.Show($"Error al guardar cambios: {ex.Message}",
+                    "Error", System.Windows.Forms.MessageBoxButtons.OK,
+                    System.Windows.Forms.MessageBoxIcon.Error);
+            }
         }
 
         /// <summary>
