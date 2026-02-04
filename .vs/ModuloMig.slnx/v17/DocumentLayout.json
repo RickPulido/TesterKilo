@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|c:\\users\\edgar.pulido\\documents\\usbc\\modulomig\\modulomig\\controlador\\configcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|solutionrelative:modulomig\\controlador\\configcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|c:\\users\\edgar.pulido\\documents\\usbc\\modulomig\\modulomig\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|solutionrelative:modulomig\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\modulomig\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|solutionrelative:modulomig\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\modulomig\\data\\idataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|solutionrelative:modulomig\\data\\idataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\modulomig\\controlador\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|solutionrelative:modulomig\\controlador\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\modulomig\\data\\modulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|solutionrelative:modulomig\\data\\modulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\modulomig\\controlador\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|solutionrelative:modulomig\\controlador\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|c:\\users\\edgar.pulido\\documents\\usbc\\modulomig\\modulomig\\controlador\\modulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|solutionrelative:modulomig\\controlador\\modulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\modulomig\\data\\sqldataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|solutionrelative:modulomig\\data\\sqldataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\modulomig\\vista\\interfaz\\imoduleview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|solutionrelative:modulomig\\vista\\interfaz\\imoduleview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\modulomig\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{41B397B8-55A3-4C7D-A892-B993CB856A49}|ModuloMig\\ModuloMig.csproj|solutionrelative:modulomig\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConfigController.cs",
+              "DocumentMoniker": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Controlador\\ConfigController.cs",
+              "RelativeDocumentMoniker": "ModuloMig\\Controlador\\ConfigController.cs",
+              "ToolTip": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Controlador\\ConfigController.cs",
+              "RelativeToolTip": "ModuloMig\\Controlador\\ConfigController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAApwD4AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T21:37:57.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\FormLogin.cs",
+              "RelativeDocumentMoniker": "ModuloMig\\FormLogin.cs",
+              "ToolTip": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\FormLogin.cs",
+              "RelativeToolTip": "ModuloMig\\FormLogin.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAApwFwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T21:08:18.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ModuleController.cs",
+              "DocumentMoniker": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Controlador\\ModuleController.cs",
+              "RelativeDocumentMoniker": "ModuloMig\\Controlador\\ModuleController.cs",
+              "ToolTip": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Controlador\\ModuleController.cs",
+              "RelativeToolTip": "ModuloMig\\Controlador\\ModuleController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAApwGoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T20:20:56.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\MainForm.cs",
+              "RelativeDocumentMoniker": "ModuloMig\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\MainForm.cs",
+              "RelativeToolTip": "ModuloMig\\MainForm.cs",
+              "ViewState": "AgIAABgEAAAAAAAAAADgvz4EAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T18:29:59.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Controlador\\AdminController.cs",
+              "RelativeDocumentMoniker": "ModuloMig\\Controlador\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Controlador\\AdminController.cs",
+              "RelativeToolTip": "ModuloMig\\Controlador\\AdminController.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAEwHgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T17:45:23.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ModuloRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Data\\ModuloRepository.cs",
+              "RelativeDocumentMoniker": "ModuloMig\\Data\\ModuloRepository.cs",
+              "ToolTip": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Data\\ModuloRepository.cs",
+              "RelativeToolTip": "ModuloMig\\Data\\ModuloRepository.cs",
+              "ViewState": "AgIAABcBAAAAAAAAAAApwOEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T20:10:21.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainController.cs",
+              "DocumentMoniker": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Controlador\\MainController.cs",
+              "RelativeDocumentMoniker": "ModuloMig\\Controlador\\MainController.cs",
+              "ToolTip": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Controlador\\MainController.cs",
+              "RelativeToolTip": "ModuloMig\\Controlador\\MainController.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAuwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T19:49:36.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Data\\IDataAccess.cs",
+              "RelativeDocumentMoniker": "ModuloMig\\Data\\IDataAccess.cs",
+              "ToolTip": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Data\\IDataAccess.cs",
+              "RelativeToolTip": "ModuloMig\\Data\\IDataAccess.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T19:50:06.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SqlDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Data\\SqlDataAccess.cs",
+              "RelativeDocumentMoniker": "ModuloMig\\Data\\SqlDataAccess.cs",
+              "ToolTip": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Data\\SqlDataAccess.cs",
+              "RelativeToolTip": "ModuloMig\\Data\\SqlDataAccess.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T19:49:16.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IModuleView.cs",
+              "DocumentMoniker": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Vista\\Interfaz\\IModuleView.cs",
+              "RelativeDocumentMoniker": "ModuloMig\\Vista\\Interfaz\\IModuleView.cs",
+              "ToolTip": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\Vista\\Interfaz\\IModuleView.cs",
+              "RelativeToolTip": "ModuloMig\\Vista\\Interfaz\\IModuleView.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T19:48:03.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainForm.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\MainForm.cs",
+              "RelativeDocumentMoniker": "ModuloMig\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Edgar.Pulido\\Documents\\USBC\\ModuloMig\\ModuloMig\\MainForm.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ModuloMig\\MainForm.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:19:49.578Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

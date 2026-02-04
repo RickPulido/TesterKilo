@@ -1,0 +1,11 @@
+C:\Users\rickp\source\repos\ModuloMig\ModuloMig\obj\Debug\ModuloMig.csproj.AssemblyReference.cache
+C:\Users\rickp\source\repos\ModuloMig\ModuloMig\obj\Debug\ModuloMig.Properties.Resources.resources
+C:\Users\rickp\source\repos\ModuloMig\ModuloMig\obj\Debug\ModuloMig.csproj.GenerateResource.cache
+C:\Users\rickp\source\repos\ModuloMig\ModuloMig\obj\Debug\ModuloMig.csproj.CoreCompileInputs.cache
+C:\Users\rickp\source\repos\ModuloMig\ModuloMig\obj\Debug\ModuleGPI.MainForm.resources
+C:\Users\Edgar.Pulido\Documents\USBC\ModuloMig\ModuloMig\obj\Debug\ModuloMig.csproj.AssemblyReference.cache
+C:\Users\Edgar.Pulido\Documents\USBC\ModuloMig\ModuloMig\obj\Debug\ModuloMig.FormLogin.resources
+C:\Users\Edgar.Pulido\Documents\USBC\ModuloMig\ModuloMig\obj\Debug\ModuloMig.MainForm.resources
+C:\Users\Edgar.Pulido\Documents\USBC\ModuloMig\ModuloMig\obj\Debug\ModuloMig.Properties.Resources.resources
+C:\Users\Edgar.Pulido\Documents\USBC\ModuloMig\ModuloMig\obj\Debug\ModuloMig.csproj.GenerateResource.cache
+C:\Users\Edgar.Pulido\Documents\USBC\ModuloMig\ModuloMig\obj\Debug\ModuloMig.csproj.CoreCompileInputs.cache
